@@ -5,12 +5,12 @@ on:
     branches:
       - main
       - maintenance/**
-      - final
+      - final-test
   pull_request:
     branches:
       - main
       - maintenance/**
-      - final
+      - final-test
 
 permissions:
   contents: read # to fetch code (actions/checkout)
